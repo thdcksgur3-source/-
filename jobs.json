@@ -1,5 +1,47 @@
 [
   {
+    "id": "saramin_6883283132381102485",
+    "uniqueKey": "(주)유한양행_2026년도(주)유한양행인턴사원채용",
+    "mainCategory": "GENERAL",
+    "company": "(주)유한양행",
+    "title": "2026년도 (주)유한양행 인턴 사원 채용",
+    "location": "서울동작구",
+    "type": "경력5년↑",
+    "subCategories": [
+      "원가"
+    ],
+    "keywords": [
+      "원가",
+      "인턴",
+      "사람인"
+    ],
+    "deadline": "공시 참조",
+    "description": "(주)유한양행의 2026년도 (주)유한양행 인턴 사원 채용 채용공고입니다. 사람인 공식 페이지를 통해 상세내용 확인 및 지원이 가능합니다.",
+    "qualifications": "상경계열, 회계/재무 관련 자격증 우대 및 채용 공고 참조",
+    "applyUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55742799&location=ts&searchword=%EC%9B%90%EA%B0%80+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=608fbc89-2d05-453e-9935-554adfce07b2"
+  },
+  {
+    "id": "saramin_516548454368068388",
+    "uniqueKey": "대화제약(주)_에스테틱사업팀,개발팀,제제연구1팀,QC팀,공장지원팀채용",
+    "mainCategory": "GENERAL",
+    "company": "대화제약(주)",
+    "title": "에스테틱사업팀, 개발팀, 제제연구1팀, QC팀, 공장지원팀 채용",
+    "location": "서울서초구",
+    "type": "신입·경력",
+    "subCategories": [
+      "회계"
+    ],
+    "keywords": [
+      "세무",
+      "인턴",
+      "사람인"
+    ],
+    "deadline": "공시 참조",
+    "description": "대화제약(주)의 에스테틱사업팀, 개발팀, 제제연구1팀, QC팀, 공장지원팀 채용 채용공고입니다. 사람인 공식 페이지를 통해 상세내용 확인 및 지원이 가능합니다.",
+    "qualifications": "상경계열, 회계/재무 관련 자격증 우대 및 채용 공고 참조",
+    "applyUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55731778&location=ts&searchword=%EC%84%B8%EB%AC%B4+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=72be7e25-f1d2-4e73-84dd-1531a0bc9689"
+  },
+  {
     "id": "saramin_5773377700189596742",
     "uniqueKey": "삼일회계법인_[삼일회계법인]Deals업무인턴채용",
     "mainCategory": "BIG4",
