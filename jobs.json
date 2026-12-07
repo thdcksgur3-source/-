@@ -1,5 +1,47 @@
 [
   {
+    "id": "saramin_868169392910757186",
+    "uniqueKey": "안진회계법인_[딜로이트안진회계법인]회계감사부문국제통상그룹인턴",
+    "mainCategory": "BIG4",
+    "company": "안진회계법인",
+    "title": "[딜로이트 안진회계법인] 회계감사부문 국제통상그룹 인턴",
+    "location": "서울영등포구",
+    "type": "신입",
+    "subCategories": [
+      "회계"
+    ],
+    "keywords": [
+      "감사",
+      "인턴",
+      "사람인"
+    ],
+    "deadline": "공시 참조",
+    "description": "안진회계법인의 [딜로이트 안진회계법인] 회계감사부문 국제통상그룹 인턴 채용공고입니다. 사람인 공식 페이지를 통해 상세내용 확인 및 지원이 가능합니다.",
+    "qualifications": "상경계열, 회계/재무 관련 자격증 우대 및 채용 공고 참조",
+    "applyUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55768716&location=ts&searchword=%EA%B0%90%EC%82%AC+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=6f3ab63b-9fb2-47ae-8d5f-035300eed6b3"
+  },
+  {
+    "id": "saramin_546581450749517711",
+    "uniqueKey": "(주)대학내일_[대학내일]마케팅AE,에디터,디자이너,인사,재무인턴/신입/경력",
+    "mainCategory": "GENERAL",
+    "company": "(주)대학내일",
+    "title": "[대학내일] 마케팅AE,에디터,디자이너,인사,재무 인턴/신입/경력",
+    "location": "서울마포구",
+    "type": "경력무관",
+    "subCategories": [
+      "재무"
+    ],
+    "keywords": [
+      "재무",
+      "인턴",
+      "사람인"
+    ],
+    "deadline": "공시 참조",
+    "description": "(주)대학내일의 [대학내일] 마케팅AE,에디터,디자이너,인사,재무 인턴/신입/경력 채용공고입니다. 사람인 공식 페이지를 통해 상세내용 확인 및 지원이 가능합니다.",
+    "qualifications": "상경계열, 회계/재무 관련 자격증 우대 및 채용 공고 참조",
+    "applyUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767191&location=ts&searchword=%EC%9E%AC%EB%AC%B4+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=e9219d4b-1e64-4af3-a09e-4f888f953a23"
+  },
+  {
     "id": "saramin_4253032413681033140",
     "uniqueKey": "뉴셀렉트(주)_[재무·회계]이커머스매출정산(인턴)",
     "mainCategory": "GENERAL",
