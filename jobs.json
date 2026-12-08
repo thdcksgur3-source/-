@@ -1,5 +1,47 @@
 [
   {
+    "id": "saramin_-7016531729212638308",
+    "uniqueKey": "삼정KPMG_[삼정KPMG]회계팀연말정산인턴채용",
+    "mainCategory": "BIG4",
+    "company": "삼정KPMG",
+    "title": "[삼정KPMG] 회계팀 연말정산 인턴 채용",
+    "location": "서울강남구",
+    "type": "신입",
+    "subCategories": [
+      "회계"
+    ],
+    "keywords": [
+      "회계",
+      "인턴",
+      "사람인"
+    ],
+    "deadline": "공시 참조",
+    "description": "삼정KPMG의 [삼정KPMG] 회계팀 연말정산 인턴 채용 채용공고입니다. 사람인 공식 페이지를 통해 상세내용 확인 및 지원이 가능합니다.",
+    "qualifications": "상경계열, 회계/재무 관련 자격증 우대 및 채용 공고 참조",
+    "applyUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55776518&location=ts&searchword=%ED%9A%8C%EA%B3%84+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=0a11117a-3709-47db-8400-809d7cac043a"
+  },
+  {
+    "id": "saramin_5384840290480500904",
+    "uniqueKey": "후원세무법인_TKS후원2027법인세·회계인턴모집[체험형]",
+    "mainCategory": "GENERAL",
+    "company": "후원세무법인",
+    "title": "TKS후원 2027 법인세·회계 인턴모집 [체험형]",
+    "location": "서울강남구",
+    "type": "신입",
+    "subCategories": [
+      "회계"
+    ],
+    "keywords": [
+      "회계",
+      "인턴",
+      "사람인"
+    ],
+    "deadline": "공시 참조",
+    "description": "후원세무법인의 TKS후원 2027 법인세·회계 인턴모집 [체험형] 채용공고입니다. 사람인 공식 페이지를 통해 상세내용 확인 및 지원이 가능합니다.",
+    "qualifications": "상경계열, 회계/재무 관련 자격증 우대 및 채용 공고 참조",
+    "applyUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55762813&location=ts&searchword=%ED%9A%8C%EA%B3%84+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=0a11117a-3709-47db-8400-809d7cac043a"
+  },
+  {
     "id": "saramin_868169392910757186",
     "uniqueKey": "안진회계법인_[딜로이트안진회계법인]회계감사부문국제통상그룹인턴",
     "mainCategory": "BIG4",
