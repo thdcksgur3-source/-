@@ -1,5 +1,48 @@
 [
   {
+    "id": "saramin_-8087376883023335207",
+    "uniqueKey": "(주)씨아이테크_경영기획실회계자금팀신입채용",
+    "mainCategory": "GENERAL",
+    "company": "(주)씨아이테크",
+    "title": "경영기획실 회계자금팀 신입 채용",
+    "location": "서울송파구",
+    "type": "신입",
+    "subCategories": [
+      "회계",
+      "재무"
+    ],
+    "keywords": [
+      "감사",
+      "인턴",
+      "사람인"
+    ],
+    "deadline": "공시 참조",
+    "description": "(주)씨아이테크의 경영기획실 회계자금팀 신입 채용 채용공고입니다. 사람인 공식 페이지를 통해 상세내용 확인 및 지원이 가능합니다.",
+    "qualifications": "상경계열, 회계/재무 관련 자격증 우대 및 채용 공고 참조",
+    "applyUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55902483&location=ts&searchword=%EA%B0%90%EC%82%AC+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=045eb74c-0232-47c0-8eec-9eb35267cf24"
+  },
+  {
+    "id": "saramin_3303848115147021130",
+    "uniqueKey": "(주)이디야_2027년부문별수시채용",
+    "mainCategory": "GENERAL",
+    "company": "(주)이디야",
+    "title": "2027년 부문별 수시채용",
+    "location": "서울강남구",
+    "type": "신입·경력",
+    "subCategories": [
+      "원가"
+    ],
+    "keywords": [
+      "원가",
+      "인턴",
+      "사람인"
+    ],
+    "deadline": "공시 참조",
+    "description": "(주)이디야의 2027년 부문별 수시채용 채용공고입니다. 사람인 공식 페이지를 통해 상세내용 확인 및 지원이 가능합니다.",
+    "qualifications": "상경계열, 회계/재무 관련 자격증 우대 및 채용 공고 참조",
+    "applyUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55906861&location=ts&searchword=%EC%9B%90%EA%B0%80+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=5843aea9-4551-47dc-983b-b396a6ffa893"
+  },
+  {
     "id": "saramin_-3503072974808828028",
     "uniqueKey": "(주)경보제약_[경보제약]2026년12월신입/경력수시채용",
     "mainCategory": "GENERAL",
