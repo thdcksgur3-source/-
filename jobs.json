@@ -1,5 +1,48 @@
 [
   {
+    "id": "saramin_5386464977563274477",
+    "uniqueKey": "(주)서연이화_(주)서연이화2026년하반기부문별채용연계형인턴·경력직수시채용",
+    "mainCategory": "GENERAL",
+    "company": "(주)서연이화",
+    "title": "(주)서연이화 2026년 하반기 부문별 채용연계형 인턴·경력직 수시채용",
+    "location": "경기안양시",
+    "type": "신입·경력",
+    "subCategories": [
+      "회계"
+    ],
+    "keywords": [
+      "감사",
+      "인턴",
+      "사람인"
+    ],
+    "deadline": "공시 참조",
+    "description": "(주)서연이화의 (주)서연이화 2026년 하반기 부문별 채용연계형 인턴·경력직 수시채용 채용공고입니다. 사람인 공식 페이지를 통해 상세내용 확인 및 지원이 가능합니다.",
+    "qualifications": "상경계열, 회계/재무 관련 자격증 우대 및 채용 공고 참조",
+    "applyUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55914409&location=ts&searchword=%EA%B0%90%EC%82%AC+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=591f04d8-860a-471c-a250-7e7cb9765fdc"
+  },
+  {
+    "id": "saramin_-8474600175207335389",
+    "uniqueKey": "안진회계법인_[딜로이트안진회계법인]세무자문부문JSG인턴직",
+    "mainCategory": "BIG4",
+    "company": "안진회계법인",
+    "title": "[딜로이트 안진회계법인] 세무자문부문 JSG 인턴직",
+    "location": "서울영등포구",
+    "type": "신입",
+    "subCategories": [
+      "회계",
+      "세법"
+    ],
+    "keywords": [
+      "세무",
+      "인턴",
+      "사람인"
+    ],
+    "deadline": "공시 참조",
+    "description": "안진회계법인의 [딜로이트 안진회계법인] 세무자문부문 JSG 인턴직 채용공고입니다. 사람인 공식 페이지를 통해 상세내용 확인 및 지원이 가능합니다.",
+    "qualifications": "상경계열, 회계/재무 관련 자격증 우대 및 채용 공고 참조",
+    "applyUrl": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55942059&location=ts&searchword=%EC%84%B8%EB%AC%B4+%EC%9D%B8%ED%84%B4&searchType=search&paid_fl=n&search_uuid=a09e7955-e728-46ed-a07d-001b56bca787"
+  },
+  {
     "id": "saramin_-6741243451273525624",
     "uniqueKey": "(주)테크윙_2027년테크윙1차각부문수시채용",
     "mainCategory": "GENERAL",
